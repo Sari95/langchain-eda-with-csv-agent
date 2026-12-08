@@ -1,10 +1,10 @@
-#mini_eval.py
+# mini_eval.py
 from main import ask_agent
 
 tests = [
-    ("Welche Spalten haben Missing Values?", ["age", "embarked", "deck", "embark_town"]),
-    ("Zeig mir die ersten 3 Spalten mit ihren Datentypen.", ["survived", "pclass", "sex"]),
-    ("Gib mir eine statistische Zusammenfassung der Spalte 'age'.", ["mean", "min", "max"]),
+    ("Which columns have missing values?", ["age", "embarked", "deck", "embark_town"]),
+    ("Show me the first 3 columns with their data types.", ["survived", "pclass", "sex"]),
+    ("Give me a statistical summary of the 'age' column.", ["mean", "min", "max"]),
 ]
 
 def passed(q, out, must_include):
@@ -19,4 +19,3 @@ if __name__ == "__main__":
         print(f"[{'OK' if result else 'FAIL'}] {q}\n{out}\n")
         ok += int(result)
     print(f"Passed {ok}/{len(tests)}")
-
